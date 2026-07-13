@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Sarah Mitchell',
+    role: 'Homeowner',
+    rating: 5,
+    text: 'Luxe Interiors transformed our house into a dream home. Their attention to detail and ability to understand our vision was remarkable. The team was professional, creative, and delivered beyond our expectations.',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 2,
+    name: 'James Crawford',
+    role: 'Business Owner',
+    rating: 5,
+    text: 'Our office redesign has completely transformed our work culture. The team understood our brand identity and created a space that inspires creativity. Employee satisfaction has increased dramatically.',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 3,
+    name: 'Emily Rodriguez',
+    role: 'Restaurant Owner',
+    rating: 5,
+    text: 'The restaurant design perfectly captures the Mediterranean essence we wanted. Guests constantly compliment the ambiance. Luxe Interiors brought our vision to life in ways we never imagined possible.',
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 4,
+    name: 'Michael Chen',
+    role: 'Real Estate Developer',
+    rating: 5,
+    text: 'Working with Luxe Interiors on our luxury condos was exceptional. Their designs significantly increased property values and buyer interest. A true partnership that delivered outstanding results.',
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 5,
+    name: 'Priya Sharma',
+    role: 'Interior Design Enthusiast',
+    rating: 5,
+    text: 'From the initial consultation to the final reveal, every step was seamless. The team\'s creativity and professionalism are unmatched. Our home now feels like a magazine cover every single day.',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face',
+  },
+]
